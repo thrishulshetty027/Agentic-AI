@@ -1,0 +1,8 @@
+llama-index>=0.10
+llama-index-llms-ollama
+llama-index-embeddings-huggingface
+
+sentence-transformers
+python-dotenv
+
+ollama
